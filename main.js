@@ -12678,11 +12678,13 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
   // src/App.tsx
   var import_jsx_runtime27 = __toESM(require_jsx_runtime());
   var PHONE_1 = "01008471115";
-  var PHONE_2 = "01007023767";
-  var PHONE_3 = "0242452232";
+  var PHONE_2 = "01142594580";
+  var PHONE_3 = "01007023767";
+  var PHONE_4 = "01112452844";
   var EMAIL = "info.al-fath.duct@gmail.com";
-  var ADDRESS = "\u0634\u0627\u0631\u0639 \u0623\u0628\u0648 \u0627\u0644\u063A\u064A\u0637\u060C \u0627\u0644\u0642\u0646\u0627\u0637\u0631 \u0627\u0644\u062E\u064A\u0631\u064A\u0629\u060C \u0627\u0644\u0642\u0644\u064A\u0648\u0628\u064A\u0629";
-  var MAPS_QUERY = "\u0627\u0644\u0641\u062A\u062D \u0644\u0644\u0635\u0646\u0627\u0639\u0627\u062A \u0627\u0644\u0647\u0646\u062F\u0633\u064A\u0629 \u0634\u0627\u0631\u0639 \u0623\u0628\u0648 \u0627\u0644\u063A\u064A\u0637 \u0627\u0644\u0642\u0646\u0627\u0637\u0631 \u0627\u0644\u062E\u064A\u0631\u064A\u0629 \u0627\u0644\u0642\u0644\u064A\u0648\u0628\u064A\u0629";
+  var ADDRESS = "طريق القناطر الخيرية - المنطقة الصناعية - خلف شركة كوكاكولا - القليوبية - مصر";
+  var ADDRESS_EN = "Qanater El Khayreya Road - Industrial Zone - behind Coca-Cola Company - Qalyubia - Egypt";
+  var MAPS_QUERY = ADDRESS;
   var FOUNDED = 2016;
   var tel = (n) => `tel:${n.startsWith("0") ? "+20" + n.slice(1) : n}`;
   var YEARS = Math.max(1, (/* @__PURE__ */ new Date()).getFullYear() - FOUNDED);
@@ -12939,7 +12941,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
               ] }),
               /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("li", { children: [
                 /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: pick("\u0627\u0644\u0645\u0635\u0646\u0639", "Factory") }),
-                /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: pick("\u0627\u0644\u0642\u0646\u0627\u0637\u0631 \u0627\u0644\u062E\u064A\u0631\u064A\u0629\u060C \u0627\u0644\u0642\u0644\u064A\u0648\u0628\u064A\u0629", "Qanater El Khayreya, Qalyubia") })
+                /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("b", { children: pick(ADDRESS, ADDRESS_EN) })
               ] }),
               /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("li", { children: [
                 /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { children: pick("\u0627\u0644\u0645\u0634\u0627\u0631\u064A\u0639 \u0627\u0644\u0645\u0646\u0641\u0651\u0630\u0629", "Projects delivered") }),
@@ -12984,7 +12986,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: pick("\u0627\u0644\u0639\u0645\u0644\u0627\u0621", "Clients"), heading: pick("\u0645\u0646 \u0639\u0645\u0644\u0627\u0626\u0646\u0627", "Some of our clients"), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("ul", { className: "af-clientstrip", children: [...CLIENT_NAMES].sort((a, b) => a.length - b.length).slice(0, 24).map((name) => /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("li", { children: name }, name)) }) }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: pick("\u062A\u0648\u0627\u0635\u0644", "Contact"), heading: pick("\u0643\u0644\u0645\u0646\u0627 \u0639\u0644\u0649 \u0637\u0648\u0644", "Talk to us directly"), children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-contact-grid", children: [
-            [PHONE_1, PHONE_2, PHONE_3].map((phone) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("a", { className: "af-contact-card", href: tel(phone), children: [
+            [PHONE_1, PHONE_2, PHONE_3, PHONE_4].map((phone) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("a", { className: "af-contact-card", href: tel(phone), children: [
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "af-contact-label", children: pick("\u062A\u0644\u064A\u0641\u0648\u0646", "Phone") }),
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { className: "af-contact-value", children: phone })
             ] }, phone)),
@@ -12999,8 +13001,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "12", cy: "10", r: "2.6" })
             ] }) }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-locate-text", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-title", children: pick("\u0627\u0644\u0642\u0646\u0627\u0637\u0631 \u0627\u0644\u062E\u064A\u0631\u064A\u0629\u060C \u0627\u0644\u0642\u0644\u064A\u0648\u0628\u064A\u0629", "Qanater El Khayreya, Qalyubia") }),
-              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-sub", children: pick("\u0634\u0627\u0631\u0639 \u0623\u0628\u0648 \u0627\u0644\u063A\u064A\u0637 \u2014 \u0627\u0644\u0645\u0635\u0646\u0639", "Abu El-Gheit Street \u2014 the factory") })
+              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-title", children: pick("العنوان", "Address") }),
+              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-sub", children: pick(ADDRESS, ADDRESS_EN) })
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-locate-actions", children: [
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { className: "af-btn af-btn-solid af-btn-small", href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`, target: "_blank", rel: "noreferrer", children: pick("\u0627\u0641\u062A\u062D \u0639\u0644\u0649 \u062E\u0631\u0627\u0626\u0637 \u062C\u0648\u062C\u0644", "Open in Google Maps") }),
@@ -13170,11 +13172,11 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           {
             title: pick("\u0627\u062A\u0635\u0644 \u0628\u0646\u0627", "Contact"),
             intro: pick("\u0643\u0644\u0645\u0646\u0627 \u0639\u0644\u0649 \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0623\u0648 \u0627\u0628\u0639\u062A \u0625\u064A\u0645\u064A\u0644\u060C \u0648\u062F\u0647 \u0643\u0644 \u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u0634\u0631\u0643\u0629 \u0645\u0646 \u0645\u0644\u0641 \u0627\u0644\u0627\u0639\u062A\u0645\u0627\u062F.", "Call us or send an email. These are the company details from the submittal file."),
-            fact: pick(ADDRESS, "Abu El-Gheit St., Qanater El Khayreya, Qalyubia")
+            fact: pick(ADDRESS, ADDRESS_EN)
           }
         ),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Vo, { label: pick("\u0627\u0644\u0623\u0631\u0642\u0627\u0645", "Numbers"), heading: pick("\u062A\u0644\u064A\u0641\u0648\u0646", "Phone"), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-contact-grid", children: [
-          [PHONE_1, PHONE_2, PHONE_3].map((phone) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("a", { className: "af-contact-card", href: tel(phone), children: [
+          [PHONE_1, PHONE_2, PHONE_3, PHONE_4].map((phone) => /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("a", { className: "af-contact-card", href: tel(phone), children: [
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "af-contact-label", children: pick("\u062A\u0644\u064A\u0641\u0648\u0646", "Phone") }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { className: "af-contact-value", children: phone })
           ] }, phone)),
@@ -13184,15 +13186,15 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           ] })
         ] }) }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Vo, { label: pick("\u0627\u0644\u0639\u0646\u0648\u0627\u0646", "Address"), heading: pick("\u0627\u0644\u0645\u0635\u0646\u0639", "Factory"), children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: pick(ADDRESS, "Abu El-Gheit St., Qanater El Khayreya, Qalyubia, Egypt") }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(qo, { children: pick(ADDRESS, ADDRESS_EN) }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-locate", children: [
             /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("span", { className: "af-locate-pin", "aria-hidden": "true", children: /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("svg", { viewBox: "0 0 24 24", children: [
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("path", { d: "M12 22s7-6.2 7-12A7 7 0 0 0 5 10c0 5.8 7 12 7 12z" }),
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("circle", { cx: "12", cy: "10", r: "2.6" })
             ] }) }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-locate-text", children: [
-              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-title", children: pick("\u0627\u0644\u0642\u0646\u0627\u0637\u0631 \u0627\u0644\u062E\u064A\u0631\u064A\u0629\u060C \u0627\u0644\u0642\u0644\u064A\u0648\u0628\u064A\u0629", "Qanater El Khayreya, Qalyubia") }),
-              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-sub", children: pick("\u0634\u0627\u0631\u0639 \u0623\u0628\u0648 \u0627\u0644\u063A\u064A\u0637 \u2014 \u0627\u0644\u0645\u0635\u0646\u0639", "Abu El-Gheit Street \u2014 the factory") })
+              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-title", children: pick("العنوان", "Address") }),
+              /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-locate-sub", children: pick(ADDRESS, ADDRESS_EN) })
             ] }),
             /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "af-locate-actions", children: [
               /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { className: "af-btn af-btn-solid af-btn-small", href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`, target: "_blank", rel: "noreferrer", children: pick("\u0627\u0641\u062A\u062D \u0639\u0644\u0649 \u062E\u0631\u0627\u0626\u0637 \u062C\u0648\u062C\u0644", "Open in Google Maps") }),
@@ -13292,7 +13294,8 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-footer-h", children: pick("\u062A\u0644\u064A\u0641\u0648\u0646", "Phone") }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: tel(PHONE_1), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: PHONE_1 }) }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: tel(PHONE_2), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: PHONE_2 }) }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: tel(PHONE_3), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: PHONE_3 }) })
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: tel(PHONE_3), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: PHONE_3 }) }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("a", { href: tel(PHONE_4), children: /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("bdi", { children: PHONE_4 }) })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-footer-h", children: pick("\u0625\u064A\u0645\u064A\u0644", "Email") }),
@@ -13300,7 +13303,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { children: [
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-footer-h", children: pick("\u0627\u0644\u0639\u0646\u0648\u0627\u0646", "Address") }),
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-footer-text", children: pick(ADDRESS, "Abu El-Gheit St., Qanater El Khayreya, Qalyubia") })
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)("p", { className: "af-footer-text", children: pick(ADDRESS, ADDRESS_EN) })
         ] })
       ] })
     ] });
